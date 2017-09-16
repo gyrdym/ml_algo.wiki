@@ -3,9 +3,17 @@ Welcome to the dart_ml wiki!
 * [Introduction](https://github.com/gyrdym/dart_ml/wiki/Introduction)
 
 * [Mathematic foundations of Machine Learning](https://github.com/gyrdym/dart_ml/wiki/Mathematic-foundation-of-Machine-learning)
+   * [Vector]()
+   * [Matrix]()
+   * [Derivative]()
+   * [Functions extrema]()
+   * [Gradient]()
+   * [Gradient descent]()
 
 * [Supervised machine learning]()
-
+   * [Loss functions]()
    * [Linear Regression]()
+   * [Linear Classification]()
+       * [Logistic Regression]()
 
 * [Unsupervised machine learning]()
