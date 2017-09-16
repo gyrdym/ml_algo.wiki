@@ -6,6 +6,6 @@ Welcome to the dart_ml wiki!
 
 * [Supervised machine learning]()
 
- * [Linear Regression]()
+   * [Linear Regression]()
 
 * [Unsupervised machine learning]()
