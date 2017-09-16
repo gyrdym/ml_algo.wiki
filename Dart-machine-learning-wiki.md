@@ -15,5 +15,7 @@ Welcome to the dart_ml wiki!
    * [Linear Regression]()
    * [Linear Classification]()
        * [Logistic Regression]()
+       * [Support vector machine]()
 
 * [Unsupervised machine learning]()
+   * [K-means clustering]
