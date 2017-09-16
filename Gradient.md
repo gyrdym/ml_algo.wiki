@@ -1,1 +1,1 @@
-Foundation of gradient optimization methods is a _gradient_.
+Foundation of gradient optimization methods is a _gradient_. Gradient is a vector which is consisted of partial derivatives, thus this vector points in the direction of the greatest growth. For example, let us consider the following function:
