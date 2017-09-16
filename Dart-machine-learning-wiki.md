@@ -1,11 +1,11 @@
 Welcome to the dart_ml wiki!
 
-+ [Introduction](https://github.com/gyrdym/dart_ml/wiki/Introduction)
+* [Introduction](https://github.com/gyrdym/dart_ml/wiki/Introduction)
 
-+ [Mathematic foundations of Machine Learning](https://github.com/gyrdym/dart_ml/wiki/Mathematic-foundation-of-Machine-learning)
+* [Mathematic foundations of Machine Learning](https://github.com/gyrdym/dart_ml/wiki/Mathematic-foundation-of-Machine-learning)
 
-+ [Supervised machine learning]()
+* [Supervised machine learning]()
 
-1 [Linear Regression]()
+ * [Linear Regression]()
 
-+. [Unsupervised machine learning]()
+* [Unsupervised machine learning]()
