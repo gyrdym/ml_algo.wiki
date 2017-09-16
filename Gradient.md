@@ -1,0 +1,1 @@
+Foundation of gradient optimization methods is a _gradient_.
