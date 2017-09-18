@@ -6,3 +6,5 @@ Vector in algebraic sense is a sequence of numerical elements. There are several
 * Scalar product of vectors (aka dot product, both operands are vectors, result of the operation - a scalar)
 * Addition of a scalar and a vector
 * Subtraction a scalar from a vector
+
+Vector is an atom of machine learning and, of course, is a base structure of this library. A couple of classes of the structure is implemented in [simd_vector library](https://github.com/gyrdym/simd_vector).
