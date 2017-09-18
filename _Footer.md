@@ -1,0 +1,1 @@
+[To the table of content](https://github.com/gyrdym/dart_ml/wiki/Dart-machine-learning-wiki)
