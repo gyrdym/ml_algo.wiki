@@ -1,1 +1,1 @@
-[To the table of content](https://github.com/gyrdym/dart_ml/wiki/Dart-machine-learning-wiki)
+[To the table of contents](https://github.com/gyrdym/dart_ml/wiki/Dart-machine-learning-wiki)
