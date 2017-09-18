@@ -8,3 +8,5 @@ Vector in algebraic sense is a sequence of numerical elements. There are several
 * Subtraction a scalar from a vector
 
 Vector is an atom of machine learning and, of course, is a base structure of this library. A couple of classes of the structure is implemented in [simd_vector library](https://github.com/gyrdym/simd_vector).
+
+Why is vectors so important for machine learning? Answer is quite simple: because it is very convinient to union features of a considered object into such a structure.
