@@ -1,5 +1,5 @@
 ## What is Machine Learning?
 
-## Machine learning algorithms classifications
+## Machine learning algorithms classification
 
 ## Role of mathematics in Machine Learning
