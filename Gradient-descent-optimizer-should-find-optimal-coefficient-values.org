@@ -1,0 +1,57 @@
+/Formula, using for gradient descent:/
+ 
+c_{i} = c_{i-1} - \eta * g
+
+where: 
+ - i - number of iteration
+ - c - vector of coefficients
+ - \eta - leraning rate
+ - g - gradient vector
+
+
+*** iteration 1:
+ 
+Precalculated gradient vector, g, - (8, 8, 8)
+
+Previously calculated coefficient vector, *c*, - (0, 0, 0)
+
+Learning rate, \eta, - 2.0
+
+c_{1} = c_{1}^{'} - \eta * g_{1} = 0 - 2 * 8 = -16
+
+c_{2} = c_{2}^{'} - \eta * g_{2} = 0 - 2 * 8 = -16
+
+c_{3} = c_{3}^{'} - \eta * g_{3} = 0 - 2 * 8 = -16
+
+c = (-16, -16, -16)
+
+*** iteration 2:
+
+Precalculated gradient vector, g, - (8, 8, 8)
+
+Previously calculated coefficient vector, *c*, - (-16, -16, -16)
+
+Learning rate, \eta, - 2.0
+
+c_{1} = c_{1}^{'} - \eta * g_{1} = -16 - 2 * 8 = -32
+
+c_{2} = c_{2}^{'} - \eta * g_{2} = -16 - 2 * 8 = -32
+
+c_{3} = c_{3}^{'} - \eta * g_{3} = -16 - 2 * 8 = -32
+
+c = (-32, -32, -32)
+
+*** iteration 3:
+Precalculated gradient vector, g, - (8, 8, 8)
+
+Previously calculated coefficient vector, *c*, - (-32, -32, -32)
+
+Learning rate, \eta, - 2.0
+
+c_{1} = c_{1}^{'} - \eta * g_{1} = -32 - 2 * 8 = -48
+
+c_{2} = c_{2}^{'} - \eta * g_{2} = -32 - 2 * 8 = -48
+
+c_{3} = c_{3}^{'} - \eta * g_{3} = -32 - 2 * 8 = -48
+
+c = (-48, -48, -48)
