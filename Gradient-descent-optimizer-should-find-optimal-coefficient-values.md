@@ -1,4 +1,4 @@
-iteration 1:
+### iteration 1:
  
 gradient = [8, 8, 8]
 
