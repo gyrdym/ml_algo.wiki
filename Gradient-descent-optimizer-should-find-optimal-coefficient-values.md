@@ -4,7 +4,7 @@ Precalculated gradient vector - (8, 8, 8)
 
 Previously calculated coefficient vector - (0, 0, 0)
 
-Learning rate (\Eta) - 2.0
+Learning rate ($$ \eta $$) - 2.0
 
 c_1 = c_1_prev - eta * partial = 0 - 2 * 8 = -16
 c_2 = c_2_prev - eta * partial = 0 - 2 * 8 = -16
