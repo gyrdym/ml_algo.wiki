@@ -13,7 +13,7 @@ where:
  
 Precalculated gradient vector, g, - (8, 8, 8)
 
-Previously calculated coefficient vector, *c*, - (0, 0, 0)
+Previously calculated coefficient vector, c^{'}, - (0, 0, 0)
 
 Learning rate, \eta, - 2.0
 
@@ -29,7 +29,7 @@ c = (-16, -16, -16)
 
 Precalculated gradient vector, g, - (8, 8, 8)
 
-Previously calculated coefficient vector, *c*, - (-16, -16, -16)
+Previously calculated coefficient vector, c^{'}, - (-16, -16, -16)
 
 Learning rate, \eta, - 2.0
 
@@ -44,7 +44,7 @@ c = (-32, -32, -32)
 *** iteration 3:
 Precalculated gradient vector, g, - (8, 8, 8)
 
-Previously calculated coefficient vector, *c*, - (-32, -32, -32)
+Previously calculated coefficient vector, c^{'}, - (-32, -32, -32)
 
 Learning rate, \eta, - 2.0
 
