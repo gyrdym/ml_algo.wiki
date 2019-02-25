@@ -1,0 +1,1 @@
+Logistic regression is a classification algorithm that iteratively maximizes likelihood of given data. 
