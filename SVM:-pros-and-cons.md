@@ -1,3 +1,5 @@
+notes from the [article](https://www.analyticsvidhya.com/blog/2017/09/understaing-support-vector-machine-example-code/)
+
 ### Pros:
 1. It works really well with clear margin of separation
 1. It is effective in high dimensional spaces.
